@@ -3,6 +3,30 @@
 Simple platform for radar data visualization and manipulation.
 
 ---
+## Create a virtual environment 
+After cloning the project from this repository, create the `venv` in the same folder as the project by running the python command:
+
+```python
+   python -m venv venv
+```
+Your folder should look to something like:
+
+```text
+   your_folder/
+   |
+   ├── venv
+   └── PyRadarBackend
+```
+
+---
+
+## Install dependencies
+Get inside the application folder then:
+```python
+   pip install -r requirements.txt
+```
+
+---
 
 ## Application setup
 
