@@ -4,7 +4,7 @@
 cd ..
 source venv/bin/activate
 #get inside the project folder
-cd prad
+cd PyRadarBackend
 #define the environment variable
 export ENV=dev
 #run the server
